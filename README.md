@@ -2,7 +2,7 @@
 
 # Juan Rey
 
-**Systems & quantitative software engineer**
+**Blockchain & Microservices & AI**
 
 I build end-to-end systems for market data, trading, and distributed products —
 from memory-mapped tick storage in Rust to real-time dashboards and smart-contract commerce.
@@ -105,8 +105,8 @@ operational tooling, and the interface people actually use.
 
 <div align="center">
 
-<img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ossxall&show_icons=true&hide_border=true&count_private=true&theme=transparent" />
-<img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ossxall&layout=compact&langs_count=8&hide_border=true&count_private=true&theme=transparent" />
+<img height="165" alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=ossxall&show_icons=true&hide_border=true&count_private=true&theme=transparent" />
+<img height="165" alt="Top languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ossxall&layout=compact&langs_count=8&hide_border=true&count_private=true&theme=transparent" />
 
 <br />
 
